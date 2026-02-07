@@ -1,0 +1,216 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f9d423, #ffeb99);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 30px 15px;
+    zoom:2.8;
+}
+
+.container {
+    background-color: #ffffff;
+    max-width: 400px;
+    width: 100%;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.cliente {
+    margin-bottom: 20px;
+}
+
+.cliente label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.cliente input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.cardapio h2 {
+    margin-bottom: 10px;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.info-prato {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.nome-item {
+    font-weight: 600;
+}
+
+.toggle-desc {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 26px;
+    font-weight: 600;
+    color: #2e8b57;
+    line-height: 1;
+    padding: 0 4px;
+    transition: transform 0.2s ease;
+}
+
+.descricao-prato {
+    font-size: 13px;
+    color: #555;
+    display: none;
+}
+
+.item.aberto .descricao-prato {
+    display: block;
+}
+
+.item.aberto .toggle-desc {
+    transform: rotate(180deg);
+}
+
+.preco-item {
+    color: #555;
+    font-size: 15px;
+}
+
+.enviar {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    font-size: 16px;
+    background-color: #25d366;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.enviar:hover {
+    background-color: #1ebe5d;
+}
+
+.observacao {
+    margin-bottom: 20px;
+}
+
+.observacao label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.observacao textarea {
+    width: 100%;
+    min-height: 80px;
+    padding: 10px;
+    font-size: 15px;
+    resize: vertical;
+}
+
+.amostras {
+    margin-top: 30px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: rgba(104, 166, 177, 0.25);
+    text-align: center;
+}
+
+.amostras h2 {
+    margin-bottom: 15px;
+}
+
+.galeria-marmitas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.galeria-marmitas img {
+    width: 260px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* ===== MOBILE: TUDO MAIOR ===== */
+
+@media (max-width: 600px) {
+
+    html {
+        font-size: 300%;
+    }
+
+    body {
+        padding: 20px;
+    }
+
+    .container {
+        max-width: 100%;
+        padding: 28px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .nome-item {
+        font-size: 20px;
+    }
+
+    .descricao-prato {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .preco-item {
+        font-size: 18px;
+    }
+
+    .toggle-desc {
+        font-size: 32px;
+    }
+
+    input[type="checkbox"] {
+        transform: scale(1.8);
+    }
+
+    .enviar {
+        font-size: 20px;
+        padding: 20px;
+        border-radius: 14px;
+    }
+
+    .galeria-marmitas img {
+        width: 100%;
+        max-width: 340px;
+    }
+}
